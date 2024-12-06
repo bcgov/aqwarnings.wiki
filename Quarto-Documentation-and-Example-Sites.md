@@ -12,6 +12,11 @@ Interactivity:
 - [https://quarto.org/docs/interactive/](https://quarto.org/docs/interactive/)
 - [https://quarto.org/docs/interactive/shiny/](https://quarto.org/docs/interactive/shiny/)
 
+Variables & Meta:
+- [https://quarto.org/docs/authoring/front-matter.html](https://quarto.org/docs/authoring/front-matter.html)
+- [https://quarto.org/docs/projects/quarto-projects.html#directory-metadata](https://quarto.org/docs/projects/quarto-projects.html#directory-metadata)
+- [https://quarto.org/docs/authoring/variables.html#meta](https://quarto.org/docs/authoring/variables.html#meta)
+
 ## Reviewed extensions
 
 - [https://github.com/gadenbuie/quarto-partials](https://github.com/gadenbuie/quarto-partials)
